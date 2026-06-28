@@ -1,0 +1,298 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retiree Crew | First Responder Wellness</title>
+  <meta name="description" content="Health services dedicated to retired firefighters and first responders in the North Denver Metro area.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .retiree-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    @media (max-width: 840px) {
+      .retiree-intro { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+    .retiree-intro img {
+      border-radius: var(--radius-lg);
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      box-shadow: var(--shadow-lg);
+    }
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+    @media (max-width: 768px) {
+      .benefit-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .benefit-grid { grid-template-columns: 1fr; }
+    }
+    .benefit-card {
+      background: var(--white);
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      text-align: center;
+      transition: box-shadow var(--transition), transform var(--transition);
+    }
+    .benefit-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-4px);
+    }
+    .benefit-icon {
+      width: 60px; height: 60px;
+      background: rgba(192,57,43,.08);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.25rem;
+    }
+    .benefit-icon svg { width: 28px; height: 28px; color: var(--red); }
+    .benefit-card h4 { margin-bottom: .5rem; color: #1a1035; }
+    .benefit-card p  { font-size: .88rem; color: #4a5568; line-height: 1.7; }
+    .quote-block {
+      background: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 3.5rem;
+      text-align: center;
+      color: var(--white);
+      margin-top: 4rem;
+    }
+    .quote-block blockquote {
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-family: var(--font-head);
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--white);
+      max-width: 700px;
+      margin: 0 auto 1.5rem;
+    }
+    .quote-block blockquote::before { content: '\201C'; color: var(--gold); }
+    .quote-block blockquote::after  { content: '\201D'; color: var(--gold); }
+    .quote-block cite {
+      font-style: normal;
+      font-size: .85rem;
+      color: rgba(255,255,255,.6);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+  </style>
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header scrolled">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="https://images.squarespace-cdn.com/content/v1/678f00252bd50376fb96d588/f7068fb2-eafd-473b-84d1-7daf88457605/FRW+TRANS%402x.png?format=1500w" alt="First Responder Wellness Logo">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="services.html">Our Services</a>
+        <a href="consultation.html">Consultation Requests</a>
+        <a href="retiree.html">Retiree Crew</a>
+        <a href="contact.html" class="btn btn--primary nav-cta">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <div class="page-hero">
+    <div class="page-hero-glow"></div>
+    <div class="container">
+      <span class="section-label">For Those Who Served</span>
+      <h1>Retiree Crew</h1>
+      <p>Dedicated health support for the men and women who gave their careers to protecting our communities.</p>
+    </div>
+  </div>
+
+  <!-- Intro -->
+  <section class="section" style="background:#ffffff;">
+    <div class="container">
+      <div class="retiree-intro">
+        <div class="fade-up">
+          <img
+            src="firefighter-retiree.jpg"
+            alt="Firefighters near fire"
+            loading="lazy"
+          >
+        </div>
+        <div class="fade-up">
+          <span class="section-label">Retiree Crew</span>
+          <h2 class="grad-text">Your Service Doesn't End — Neither Does Our Care</h2>
+          <p style="color:#4a5568; margin:1rem 0 1.25rem; line-height:1.8;">
+            A career in emergency services takes a unique toll on the body and mind. From occupational
+            exposures to the cumulative stress of decades of service, retired first responders face
+            distinct health challenges that require specialized attention.
+          </p>
+          <p style="color:#4a5568; margin-bottom:2rem; line-height:1.8;">
+            The FRW Retiree Crew program provides retired firefighters and first responders with
+            access to the same expert occupational health care they received during their careers —
+            because the health impacts of this work don't disappear at retirement.
+          </p>
+          <a href="consultation.html" class="btn btn--primary">Schedule a Retiree Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Grid -->
+  <section class="section section--gray">
+    <div class="container">
+      <div style="text-align:center; max-width:580px; margin:0 auto 1rem;">
+        <span class="section-label">What We Offer</span>
+        <h2>Services for Retired First Responders</h2>
+      </div>
+      <div class="benefit-grid">
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h4>Post-Retirement Health Assessments</h4>
+          <p>Comprehensive evaluations that account for occupational history and long-term service impacts.</p>
+        </div>
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <h4>Occupational Illness Monitoring</h4>
+          <p>Surveillance and follow-up for conditions linked to firefighting exposures, including cancer screening.</p>
+        </div>
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h4>Chronic Disease Management</h4>
+          <p>Ongoing care for cardiovascular disease, pulmonary conditions, and other occupationally-related health issues.</p>
+        </div>
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <h4>Transition Health Planning</h4>
+          <p>Guidance for navigating the health and wellness transition from active duty to retirement life.</p>
+        </div>
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4>Specialist Referral Network</h4>
+          <p>Access to a network of specialists who understand the unique health history of first responders.</p>
+        </div>
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          </div>
+          <h4>Mental Health Support</h4>
+          <p>Resources and referrals for managing the psychological impacts of a career in emergency services.</p>
+        </div>
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <h4>Annual Wellness Screenings</h4>
+          <p>Ongoing preventive screenings and health monitoring to catch emerging conditions early and stay ahead of occupational health risks.</p>
+        </div>
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h4>Fitness &amp; Mobility</h4>
+          <p>Tailored exercise and mobility guidance designed to maintain strength, independence, and quality of life through retirement.</p>
+        </div>
+
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+          </div>
+          <h4>Benefits &amp; Documentation</h4>
+          <p>Support navigating disability claims, occupational illness documentation, and retirement health benefits to ensure you receive what you've earned.</p>
+        </div>
+
+      </div>
+
+      <!-- Quote Block -->
+      <div class="quote-block fade-up">
+        <blockquote>
+          The body you bring to work matters — and so does the body you carry into retirement.
+        </blockquote>
+        <cite>Dr. Alisa Koval MD, MPH/MHSA &mdash; First Responder Wellness</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="nfpa-banner">
+    <div class="container">
+      <h2>Retiree? We're Here for You.</h2>
+      <p>Contact us to learn more about Retiree Crew services or to schedule your first consultation.</p>
+      <a href="consultation.html" class="btn btn--outline">Schedule a Consultation</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="https://images.squarespace-cdn.com/content/v1/678f00252bd50376fb96d588/a0a096ed-58d8-4289-9fb0-b7d24b345667/FRW+FINAL+TRANS.png" alt="FRW Logo">
+          <p>Comprehensive occupational health for firefighters and first responders across the North Denver Metro area. A product of AMKovalMD, LLC.</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="consultation.html">Consultation Requests</a></li>
+            <li><a href="retiree.html">Retiree Crew</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:3186644758">Phone: 318-664-4758</a></li>
+            <li>Fax: 303-900-0367</li>
+            <li>North Denver Metro Area</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 <a href="index.html">First Responder Wellness</a> &mdash; A product of AMKovalMD, LLC.</span>
+        <span>Dr. Alisa Koval MD, MPH/MHSA</span>
+      </div>
+    </div>
+  
+  <div class="site-notice-footer">This site is continuously updated. Check back for new resources.</div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+

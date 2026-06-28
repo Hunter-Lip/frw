@@ -1,0 +1,288 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | First Responder Wellness</title>
+  <meta name="description" content="NFPA-compliant physicals, wellness consultations, and occupational health services for firefighters and first responders in North Denver Metro.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .services-detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    @media (max-width: 840px) {
+      .services-detail-grid { grid-template-columns: 1fr; }
+    }
+    .service-detail-card {
+      background: var(--white);
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: box-shadow var(--transition);
+    }
+    .service-detail-card:hover { box-shadow: var(--shadow-lg); }
+    .service-detail-header {
+      background: var(--navy);
+      padding: 2rem 2.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .service-detail-header .service-icon {
+      background: rgba(255,255,255,.12);
+      margin-bottom: 0;
+    }
+    .service-detail-header .service-icon svg { color: var(--gold); }
+    .service-detail-header h3 { color: var(--white); }
+    .service-detail-body { padding: 2rem 2.5rem; }
+    .service-detail-body p { color: var(--gray); margin-bottom: 1.25rem; line-height: 1.8; }
+    .service-detail-list {
+      display: flex;
+      flex-direction: column;
+      gap: .6rem;
+    }
+    .service-detail-list li {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      font-size: .9rem;
+      color: var(--gray);
+    }
+    .service-detail-list li::before {
+      content: '';
+      flex-shrink: 0;
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+    .cta-strip {
+      background: var(--off-white);
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      text-align: center;
+      margin-top: 4rem;
+      border: 1px solid var(--gray-light);
+    }
+    .cta-strip h3 { margin-bottom: .75rem; color: #1a1035; }
+    .cta-strip p { color: #4a5568; margin-bottom: 2rem; }
+  </style>
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header scrolled">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="https://images.squarespace-cdn.com/content/v1/678f00252bd50376fb96d588/f7068fb2-eafd-473b-84d1-7daf88457605/FRW+TRANS%402x.png?format=1500w" alt="First Responder Wellness Logo">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="services.html">Our Services</a>
+        <a href="consultation.html">Consultation Requests</a>
+        <a href="retiree.html">Retiree Crew</a>
+        <a href="contact.html" class="btn btn--primary nav-cta">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <div class="page-hero">
+    <div class="page-hero-glow"></div>
+    <div class="container">
+      <span class="section-label">What We Offer</span>
+      <h1>Our Services</h1>
+      <p>Specialized occupational health care built around the unique demands of emergency personnel.</p>
+    </div>
+  </div>
+
+  <!-- Photo Strip -->
+  <div class="photo-strip">
+    <img src="firefighter-services.jpg" alt="Firefighters working together on the line" loading="lazy">
+    <div class="photo-strip-overlay">
+      <div class="container">
+        <div class="photo-strip-text">
+          <span class="section-label">Our Commitment</span>
+          <h2>Built for the Demands of the Job</h2>
+          <p>From annual NFPA physicals to long-term wellness planning, every service we offer is designed around the real physical and mental demands placed on firefighters and first responders.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Detail -->
+  <section class="section" style="background:#f7f4ff;">
+    <div class="container">
+      <div class="services-detail-grid">
+
+        <!-- NFPA Physicals -->
+        <div class="service-detail-card fade-up">
+          <div class="service-detail-header">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <h3>NFPA-Compliant Physicals</h3>
+          </div>
+          <div class="service-detail-body">
+            <p>
+              Our NFPA 1582-compliant physical examinations provide a comprehensive assessment of a
+              firefighter's medical fitness for duty. These exams are essential for ensuring that
+              personnel can safely perform the demanding tasks required of first responders.
+            </p>
+            <p>Examinations include:</p>
+            <ul class="service-detail-list">
+              <li>Cardiovascular evaluation</li>
+              <li>Pulmonary function testing</li>
+              <li>Vision and hearing assessment</li>
+              <li>Medical history review</li>
+              <li>Laboratory testing</li>
+              <li>Fitness-for-duty determination</li>
+              <li>NFPA 1582 documentation</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Wellness Consultations -->
+        <div class="service-detail-card fade-up">
+          <div class="service-detail-header">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            </div>
+            <h3>Wellness Consultations</h3>
+          </div>
+          <div class="service-detail-body">
+            <p>
+              Our personalized wellness consultations are designed to address the physical and mental
+              health challenges unique to first responders — from the cumulative strain of shift work
+              to the long-term effects of occupational exposures.
+            </p>
+            <p>Consultations address:</p>
+            <ul class="service-detail-list">
+              <li>Cardiovascular health optimization</li>
+              <li>Occupational stress and resilience</li>
+              <li>Sleep and recovery strategies</li>
+              <li>Injury prevention and mobility</li>
+              <li>Nutrition and performance</li>
+              <li>Cancer screening for high-risk exposures</li>
+              <li>Long-term career health planning</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Occupational Health Network -->
+        <div class="service-detail-card fade-up">
+          <div class="service-detail-header">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+            </div>
+            <h3>Occupational Health Network</h3>
+          </div>
+          <div class="service-detail-body">
+            <p>
+              First Responder Wellness serves as a comprehensive occupational health network
+              for departments and agencies throughout the North Denver Metro area, providing
+              a coordinated approach to keeping crews healthy and mission-ready.
+            </p>
+            <p>Network services include:</p>
+            <ul class="service-detail-list">
+              <li>Department-wide health program coordination</li>
+              <li>Annual physical examination scheduling</li>
+              <li>Return-to-duty evaluations</li>
+              <li>Occupational exposure follow-up</li>
+              <li>Health education and training</li>
+              <li>Medical records management</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Retiree Health -->
+        <div class="service-detail-card fade-up">
+          <div class="service-detail-header">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <h3>Retiree Crew Services</h3>
+          </div>
+          <div class="service-detail-body">
+            <p>
+              Our Retiree Crew program is dedicated to the men and women who have served their
+              communities and now seek continued health support in retirement. We understand the
+              lasting impact of a career in emergency services.
+            </p>
+            <p>Retiree services include:</p>
+            <ul class="service-detail-list">
+              <li>Post-retirement health assessments</li>
+              <li>Occupational illness monitoring</li>
+              <li>Chronic disease management</li>
+              <li>Transition-to-retirement health planning</li>
+              <li>Access to occupational health specialists</li>
+            </ul>
+            <a href="retiree.html" style="display:inline-block; margin-top:1.25rem; color:var(--red); font-weight:600; font-size:.9rem;">Learn more about Retiree Crew &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-strip fade-up">
+        <h3>Ready to Get Started?</h3>
+        <p>Contact us to schedule a physical, consultation, or to discuss a department-wide health program.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="consultation.html" class="btn btn--primary">Request a Consultation</a>
+          <a href="contact.html" class="btn btn--outline-light">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="https://images.squarespace-cdn.com/content/v1/678f00252bd50376fb96d588/a0a096ed-58d8-4289-9fb0-b7d24b345667/FRW+FINAL+TRANS.png" alt="FRW Logo">
+          <p>Comprehensive occupational health for firefighters and first responders across the North Denver Metro area. A product of AMKovalMD, LLC.</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="consultation.html">Consultation Requests</a></li>
+            <li><a href="retiree.html">Retiree Crew</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:3186644758">Phone: 318-664-4758</a></li>
+            <li>Fax: 303-900-0367</li>
+            <li>North Denver Metro Area</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 <a href="index.html">First Responder Wellness</a> &mdash; A product of AMKovalMD, LLC.</span>
+        <span>Dr. Alisa Koval MD, MPH/MHSA</span>
+      </div>
+    </div>
+  
+  <div class="site-notice-footer">This site is continuously updated. Check back for new resources.</div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
